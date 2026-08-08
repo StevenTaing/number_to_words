@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number to Words Converter</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>Number to Words</h1>
+
+        <div class="field">
+            <label for="amount">Amount</label>
+            <input id="amount" class="number-input" type="text" inputmode="decimal" placeholder="0.00"
+                autocomplete="off" />
+            <div class="hint">
+                Numbers only • no leading zero • up to 2 decimal places
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label for="language">Language</label>
+                <select id="language">
+                    <option value="kh" selected>Khmer</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="currency">Currency</label>
+                <select id="currency">
+                    <option value="" selected>None</option>
+                    <option value="KHR">KHR</option>
+                    <option value="USD">USD</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="result-section">
+            <label>Result</label>
+            <div id="result" class="result-box">
+                <span class="placeholder">Converted text will appear here...</span>
+            </div>
+
+            <div class="actions">
+                <button id="copyBtn" class="copy-btn" type="button">
+                    Copy
+                </button>
+            </div>
+
+            <div id="status" class="status"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -212,7 +212,7 @@ function convertEnglishChunk(number) {
 
     const hundreds = Math.floor(number / 100);
     const remainder = number % 100;
-    return `${ENGLISH_ONES[hundreds]} hundred${remainder ? ` ${convertEnglishChunk(remainder)}` : ""}`;
+    return `${ENGLISH_ONES[hundreds]} Hundred${remainder ? ` ${convertEnglishChunk(remainder)}` : ""}`;
 }
 
 function numberToEnglishWords(input, currency = "") {
